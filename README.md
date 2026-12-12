@@ -48,4 +48,5 @@
 
 - 🌐 Portfolio: [vappy.tech](https://www.vappy.tech)
 - 📧 Email: arjunsharma3505@gmail.com
+- 💼 LinkedIn: [linkedin.com/in/arjun-sharmazz](https://www.linkedin.com/in/arjun-sharmazz)
 - 🎥 Robotics & dev videos: [YouTube](https://youtube.com/@vaappytech) · [Instagram](https://www.instagram.com/vappytech)
